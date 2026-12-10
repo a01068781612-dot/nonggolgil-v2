@@ -1,5 +1,5 @@
 # v2 현재 상태 (26.11.07.)
-- 운영: https://fireway119.pages.dev (Cloudflare 운영 브랜치 이름 v2) / 미리보기: https://preview.fireway119.pages.dev (`--branch preview`)
+- 운영: https://fireway119-h.pages.dev (26.12.10 새 주소, 키 6개 복사·AI 동작 확인) / 미리보기: `--branch preview` → https://preview.fireway119-h.pages.dev. 옛 fireway119.pages.dev는 그대로 둠
 - API: 전부 본인 키(농골길 Cloudflare 비밀값 복사). AI 기본 gemini-flash-lite-latest(약 2초). 남은 남의 것: OSRM 예비 경로
 - 운영에 반영됨: 모바일 화면, 쉬운 문구, 네이버형 배치(오른쪽 600px 패널·위 가로 탭), 범례(켜기/끄기·진입가능 도로 기본 끔), 소화전 171개 아이콘, 신고 지점 핀, 파란 경로, 마을정보 탭(책자), 도착지점 바꾸기, 책자 불가 지점, AI 5줄 요약
 - 26.11.07 적용 완료: 요약 4칸(화재 유형·출동·호스·마을 내 소화전), 화재 유형=건축물대장 주용도, 차량별 도착 아이콘, 패널 글자 확대, 길안내 T맵만, 검색 배너 2배·패널 옆까지, 범례 2배, 도로·경로 선 실제 폭 굵기 → 운영 반영. 미리보기 대기 항목 없음
